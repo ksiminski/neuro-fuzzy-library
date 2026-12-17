@@ -136,7 +136,7 @@ void ksi::exp_lab::fuzzy_system()
 		//          ksi::premise P1;
 		// [PL] dodanie deskryptora do przesłanki: 
 		// [EN] add descriptor to a premise
-		//          P1.addDescriptor(ksi::premise &);
+		//          P1.addDescriptor(ksi::descriptor &);
 
 		// [PL] konkluzja
 		// [EN] consequence
